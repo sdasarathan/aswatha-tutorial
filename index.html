@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Programming Concepts - Interactive Learning Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/atom-one-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/languages/python.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">🐍 Python Hub</h1>
+                <div class="header-actions">
+                    <div class="search-container">
+                        <input type="text" id="searchInput" placeholder="Search concepts..." class="search-input">
+                        <span class="search-icon">🔍</span>
+                    </div>
+                    <button id="themeToggle" class="theme-toggle">🌙</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="progress-section">
+                <h3>Progress</h3>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <p class="progress-text">
+                    <span id="progressCount">0</span> / <span id="totalCount">71</span> concepts viewed
+                </p>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <button class="nav-button active" data-category="all">
+                            📚 All Concepts
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-button" data-category="Core Python Concepts">
+                            🏗️ Core Python Concepts
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-button" data-category="Data Structures">
+                            📊 Data Structures
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-button" data-category="OOP in Python">
+                            🎯 OOP in Python
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-button" data-category="Functions and Coding">
+                            ⚙️ Functions and Coding
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-button" data-category="Python Libraries & Tools">
+                            🛠️ Libraries & Tools
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-button" data-category="Popular Coding Questions">
+                            💻 Popular Coding Questions
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-button" data-category="Miscellaneous Concepts">
+                            🔧 Miscellaneous Concepts
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-button" data-category="Advanced Python">
+                            🚀 Advanced Python
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-button" data-category="Web and Frameworks">
+                            🌐 Web and Frameworks
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-button" data-category="Best Practices">
+                            ⭐ Best Practices
+                        </button>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-button" data-category="Python Basics">
+                            📝 Python Basics
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="bookmarks-section">
+                <h3>Bookmarks</h3>
+                <div id="bookmarksList" class="bookmarks-list">
+                    <p class="no-bookmarks">No bookmarks yet</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Content Area -->
+        <section class="content">
+            <div class="content-header">
+                <h2 id="currentSection">All Python Concepts</h2>
+                <p class="section-description">Master Python programming with these comprehensive concepts and examples</p>
+            </div>
+
+            <div class="concepts-grid" id="conceptsGrid">
+                <!-- Concepts will be loaded dynamically -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Copy Success Toast -->
+    <div id="copyToast" class="copy-toast hidden">
+        ✅ Code copied to clipboard!
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
